@@ -1,0 +1,26 @@
+Voice Assistants
+First the system listens to your voice using speech recognition and converts it into text.
+Then NLP (Natural Language Processing) is used to understand what you are asking.
+The system finds like setting alarm or playing music.
+It processes the request and generates a response.
+Finally, it converts text back to voice using speech output.
+
+Self-Driving Cars
+The car uses cameras and sensors for image detection of roads, cars, and people.
+It uses CNN (Convolutional Neural Networks) to understand what it sees.
+Data from sensors is combined to understand the surroundings.
+The system decides the path and actions like stop, turn, or move.
+Then it controls steering, brakes, and speed automatically.
+
+
+Facial Recognition
+First, the system detects a face using image detection.
+Then it uses CNN to extract important facial features.
+These features are converted into a vector/numbers.
+This process is called embedding.
+Finally it compares embeddings to recognize if the person matches.
+
+
+
+Neural networks
+A neural network in AI is a model inspired by the human brain that learns patterns from data using layers of interconnected nodes (neurons). Each neuron receives input values, applies weights, adds a bias, and passes the result through an activation function to produce an output. Data flows from the input layer through hidden layers to the output layer, where predictions are made. During training, the network adjusts its weights using algorithms like backpropagation and gradient descent to minimize error and improve accuracy over time.
